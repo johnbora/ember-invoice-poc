@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#0A0C0E" />
+    <title>Ember Engine · Live 3D Invoice — McLean’s Hearth</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <section class="viewport-pane" aria-label="Interactive 3D Fireplace Viewport">
+        <div id="canvas-host" class="canvas-host"></div>
+        <div id="viewport-hud" class="viewport-hud"></div>
+      </section>
+
+      <aside id="invoice-panel" class="invoice-pane" aria-label="Configurator and Live Invoice"></aside>
+    </div>
+
+    <!-- Populated dynamically right before window.print() with a live 3D snapshot -->
+    <div id="print-sheet" class="print-only"></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
